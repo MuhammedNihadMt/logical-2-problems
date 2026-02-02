@@ -1,0 +1,28 @@
+
+
+// count digit
+--------------
+  
+void main() {
+  int number = 4567;
+  int count = 0;
+
+  while (number > 0) {
+    number = number ~/ 10;
+    count++;
+  }
+
+  print(count);
+}
+
+
+// print star pattern
+---------------------
+  
+  void main() {
+  for (int i = 1; i <= 4; i++) {
+    for (int j = 1; j <= i; j++) {
+      print("*");
+    }
+  }
+}
